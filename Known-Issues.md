@@ -8,4 +8,4 @@
   - Would ".NET MAUI in .NET 6 Preview 7 (August 2021)" be a possible candidate?
 
 - HotReload Support
-  -May need to request Hotreload support for Tizen. (ex. enable Tizen on Visual Studio.)
+  - May need to request Hotreload support for Tizen. (ex. enable Tizen on Visual Studio.)

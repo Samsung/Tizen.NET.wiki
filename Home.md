@@ -12,8 +12,7 @@ Tizen .NET is :
 - [Workload for Tizen .NET](https://github.com/Samsung/Tizen.NET/tree/main/workload)
 
 ## .NET MAUI for Tizen
-- [Tizen Backend Implementation](https://github.com/rookiejava/maui/tree/add-tizen-handler)
-- .NET MAUI Tizen Progress
-- .NET MAUI Status (Detailed)
-- .NET MAUI Tizen Demos
-- Known Issues
+* [.NET MAUI Tizen Progress](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Tizen-Progress)
+* [.NET MAUI Status (Detailed)](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Status-(Detailed))
+* [.NET MAUI Tizen Demos](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Tizen-Demos)
+* [Known Issues](https://github.com/Samsung/Tizen.NET/wiki/Known-Issues)

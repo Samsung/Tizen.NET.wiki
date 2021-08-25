@@ -3,6 +3,7 @@
 * [Workload for Tizen .NET](https://github.com/Samsung/Tizen.NET/tree/main/workload)
 
 ## .NET MAUI for Tizen
+* [Build your first .NET MAUI App](https://github.com/Samsung/Tizen.NET/wiki/Build-your-first-.NET-MAUI-App-for-Tizen)
 * [.NET MAUI Tizen Progress](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Tizen-Progress)
 * [.NET MAUI Status (Detailed)](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Status-(Detailed))
 * [.NET MAUI Tizen Demos](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Tizen-Demos)

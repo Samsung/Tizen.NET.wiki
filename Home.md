@@ -8,6 +8,7 @@ Tizen .NET is :
 - Support .NET 6
 
 ## Getting Started with .NET6 
+- [Build your first (.NET6) Tizen App using Visual Studio 2022](https://github.com/Samsung/Tizen.NET/wiki/Build-your-first-(.NET6)-Tizen-App-using-Visual-Studio-2022)
 - [Getting Started](https://github.com/Samsung/Tizen.NET/blob/main/README.md#getting-started)
 - [Workload for Tizen .NET](https://github.com/Samsung/Tizen.NET/tree/main/workload)
 

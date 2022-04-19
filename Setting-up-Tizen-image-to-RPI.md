@@ -126,3 +126,15 @@ You can also flash the SD card through command-line in Linux computer instead of
     $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb
     $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb -b tizen-unified_20201007.2_iot-boot-armv7l-rpi3.tar.gz tizen-unified_20201007.2_iot-headed-3parts-armv7l-rpi.tar.gz
     ```
+
+3. Install Plugin
+    > Connecting Wifi on a target device will be available after installing plugin.
+    1. Go to the plugin folder you downloaded and unzip.
+    2. Connect the target device with sdb
+    3. Execute install script depends on your situation.
+        - install_with_SDB.bat: on windows PC with sdb
+        - install_with_SDB.sh : on Linux PC with sdb
+        - install_on_target.sh: on internal storage of the target
+    ```
+    ~/RPI3n4_plugin_tizen-6.5 $  ./install_with_SDB.sh
+    ```

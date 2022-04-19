@@ -14,10 +14,10 @@ $ Get-ExecutionPolicy
 #### `DOTNET_ROOT` environment variable
 - If dotnet sdk is not installed in the default path, it is necessary to set the `$DOTNET_ROOT` environment variable as the installation path.
 
-#### `Visual Studio 2022 tools for Tizen`
-- After you install the `Visual Studio 2022 tools for Tizen` extension, you need admin rights to install the tizen workload at the first run. 
+#### Visual Studio Tizen extension
+- After you install the `Visual Studio 2022 tools for Tizen` extension, you need admin rights to install the Tizen workload at the first run. 
 
-#### Uninstall tizen workload
+#### Uninstall Tizen workload
 - using dotnet command with workload ID
 ```
 $ dotnet workload list

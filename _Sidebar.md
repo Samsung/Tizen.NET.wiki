@@ -9,3 +9,5 @@
 * [.NET MAUI Status (Detailed)](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Status-(Detailed))
 * [.NET MAUI Tizen Demos](https://github.com/Samsung/Tizen.NET/wiki/.NET-MAUI-Tizen-Demos)
 * [Known Issues](https://github.com/Samsung/Tizen.NET/wiki/Known-Issues)
+
+## Setup Tizen Devices

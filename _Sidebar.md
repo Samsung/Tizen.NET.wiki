@@ -11,3 +11,4 @@
 * [Known Issues](https://github.com/Samsung/Tizen.NET/wiki/Known-Issues)
 
 ## Setup Tizen Devices
+* [Setting up Tizen image to RPI3/4](https://github.com/Samsung/Tizen.NET/wiki/Setting-up-Tizen-image-to-RPI)

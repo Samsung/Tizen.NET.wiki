@@ -2,6 +2,7 @@
 * [Build your first (.NET6) Tizen App using Visual Studio 2022](https://github.com/Samsung/Tizen.NET/wiki/Build-your-first-(.NET6)-Tizen-App-using-Visual-Studio-2022)
 * [Getting Started](https://github.com/Samsung/Tizen.NET/blob/main/README.md#getting-started)
 * [Workload for Tizen .NET](https://github.com/Samsung/Tizen.NET/tree/main/workload)
+* [Trouble-Shooting](https://github.com/Samsung/Tizen.NET/wiki/Trouble-Shooting)
 
 ## .NET MAUI for Tizen
 * [Build your first .NET MAUI App](https://github.com/Samsung/Tizen.NET/wiki/Build-your-first-.NET-MAUI-App-for-Tizen)

@@ -1,5 +1,8 @@
 # Trouble Shooting
 
+If you encounter problems when installing Tizen workload,
+you need to check the following:
+
 #### Run `PowerShell` as Administrator
 - This scripts needs to be installed with admin rights.
 

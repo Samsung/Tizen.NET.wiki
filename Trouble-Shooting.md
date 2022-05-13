@@ -24,10 +24,22 @@ $ Get-ExecutionPolicy
 - using dotnet command with workload ID
 ```
 $ dotnet workload list
-설치된 워크로드 ID      설치 원본
+Installed Workload Ids      Installation Source
 ----------------------------
 tizen            SDK 6.0.300
 $ dotnet workload uninstall tizen
 ```
 - Remove workload manifest directory `C:\Program Files\dotnet\sdk-manifests\6.0.300\samsung.net.sdk.tizen`
 
+#### BadImageFormatException
+In case you face a BadImageFormatException like below. You need to set a proper `RuntimeIdentifier` on your csproj.
+```
+E/DOTNET_LAUNCHER(11568): log.cc: stdErrRedirect(120) > Unhandled exception.
+E/DOTNET_LAUNCHER(11568): log.cc: stdErrRedirect(120) > System.BadImageFormatException: Could not load file or assembly '/opt/usr/apps/com.companyname.HelloMaui/bin/HelloMaui.dll'. An attempt was made to load a program with an incorrect format.
+```
+The default `RuntimeIdentifier` for Tizen is `tizen-x86`, and you can modify it on your csproj to build tpk for device targets.
+```csproj
+<PropertyGroup Condition="$(TargetFramework.Contains('-tizen'))">    
+    <RuntimeIdentifier>tizen-armel</RuntimeIdentifier>
+</PropertyGroup>
+```

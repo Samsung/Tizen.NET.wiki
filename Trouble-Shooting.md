@@ -7,7 +7,7 @@ you need to check the following:
 - This scripts needs to be installed with admin rights.
 
 #### Check `PowerShell`security policy
-- `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution.
+- `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution. Or, `UnauthorizedAccess` error will be occured.
 ```
 $ Set-ExecutionPolicy RemoteSigned
 $ Get-ExecutionPolicy

@@ -7,11 +7,11 @@ This topic describes how to flash Tizen on SD card with or without IoT Setup Man
 1. Download Tizen images<br/>
     Download a proper boot image and a platform image.
     1) Boot Imges
-        - RPI 4: [tizen-unified_20220418.1_tizen-boot-armv7l-rpi4.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi4/)
-        - RPI 3: [tizen-unified_20220418.1_tizen-boot-armv7l-rpi3.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi3/)
+        - RPI 4: [tizen-unified_latest_tizen-boot-armv7l-rpi4.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi4/)
+        - RPI 3: [tizen-unified_latest_tizen-boot-armv7l-rpi3.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi3/)
     2) Platform Images
-        - Headed Image: IoT device with a display [tizen-unified_20220418.1_tizen-headed-armv7l.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-headed-armv7l/)
-        - Headless Image: IoT device without a display [tizen-unified_20220418.1_tizen-headless-armv7l.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-headless-armv7l/)
+        - Headed Image: IoT device with a display [tizen-unified_latest_tizen-headed-armv7l.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-headed-armv7l/)
+        - Headless Image: IoT device without a display [tizen-unified_latest_tizen-headless-armv7l.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-headless-armv7l/)
 
 2. Download Plugin
 Plugin needs to be installed to use Wifi.
@@ -124,7 +124,7 @@ You can also flash the SD card through command-line in Linux computer instead of
     For example:
     ```
     $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb
-    $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb -b tizen-unified_20201007.2_iot-boot-armv7l-rpi3.tar.gz tizen-unified_20201007.2_iot-headed-3parts-armv7l-rpi.tar.gz
+    $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb -b tizen-unified_latest_-boot-armv7l-rpi3.tar.gz tizen-unified_latest_-headed-armv7l-rpi.tar.gz
     ```
 
 3. Install Plugin

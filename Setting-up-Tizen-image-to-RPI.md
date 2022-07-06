@@ -123,7 +123,7 @@ You can also flash the SD card through command-line in Linux computer instead of
     ```
     For example:
     ```
-    $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb
+    $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb --format
     $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb -b tizen-unified_latest_-boot-armv7l-rpi3.tar.gz tizen-unified_latest_-headed-armv7l-rpi.tar.gz
     ```
 

@@ -1,7 +1,11 @@
 - Visual Studio Tools for Tizen
   - Multiple target frameworks selection on Visual Studio 2022 Preview is not yet supported properly for `net6.0-tizen`.
     <img src="https://user-images.githubusercontent.com/14328614/179672920-bf5c5032-5cc3-443f-992b-162a6beba3ad.png" width=500 />
-  - Currently, single target framework for `net6.0-tizen` is supported.
+    - CLI works for the workaround.
+    ```
+      ~$ dotnet build -f net6.0-tizen ./MauiAppWithTizen.csproj -t:Run
+    ```
+  - Currently on Visual Studio 2022 Preview, `net6.0-tizen` as a single target framework project is supported.
   - Debug run is expected to be supported from the next general release of Visual studio Tools for Tizen.
 
 - Tizen Emulator supporting .NET6

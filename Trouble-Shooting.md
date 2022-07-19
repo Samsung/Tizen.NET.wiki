@@ -3,10 +3,10 @@
 If you encounter problems when installing Tizen workload,
 you need to check the following:
 
-#### Run `PowerShell` as Administrator
+### Run `PowerShell` as Administrator
 - This scripts needs to be installed with admin rights.
 
-#### Check `PowerShell`security policy
+### Check `PowerShell`security policy
 - `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution. Or, `UnauthorizedAccess` error will be occured.
 ```
 $ Set-ExecutionPolicy RemoteSigned
@@ -14,13 +14,13 @@ $ Get-ExecutionPolicy
   RemoteSigned
 ```
 
-#### `DOTNET_ROOT` environment variable
+### `DOTNET_ROOT` environment variable
 - If dotnet sdk is not installed in the default path, it is necessary to set the `$DOTNET_ROOT` environment variable as the installation path.
 
-#### Visual Studio Tizen extension
+### Visual Studio Tizen extension
 - After you install the `Visual Studio 2022 tools for Tizen` extension, you need admin rights to install the Tizen workload at the first run. 
 
-#### Uninstall Tizen workload
+### Uninstall Tizen workload
 - using dotnet command with workload ID
 ```
 $ dotnet workload list
@@ -31,7 +31,7 @@ $ dotnet workload uninstall tizen
 ```
 - Remove workload manifest directory `C:\Program Files\dotnet\sdk-manifests\6.0.300\samsung.net.sdk.tizen`
 
-#### BadImageFormatException
+### BadImageFormatException
 In case you face a BadImageFormatException like below. You need to set a proper `RuntimeIdentifier` on your csproj.
 ```
 E/DOTNET_LAUNCHER(11568): log.cc: stdErrRedirect(120) > Unhandled exception.

@@ -6,6 +6,8 @@ The overall look and feel differences between EFL and NUI are as follows.
 ![image](https://user-images.githubusercontent.com/1029134/186378443-255ada79-ff4c-47fb-ae29-46604201e954.png)
 
 See the section below for more detailed differences.
+- [.NET MAUI Controls](https://github.com/Samsung/Tizen.NET/wiki/_new#look-and-feel-difference-of-between-efl-and-nui-net-maui-controls)
+- [.NET MAUI Core, Layouts, Compatibility and other UI concepts](https://github.com/Samsung/Tizen.NET/wiki/_new#look-and-feel-difference-of-between-efl-and-nui-net-maui-core-compatibility-and-other-ui-concepts)
 
 ### What is NUI?
 NUI is Tizen UI Framework for building **rich** applications **even on low-end IoT devices**.
@@ -19,6 +21,10 @@ NUI is Tizen UI Framework for building **rich** applications **even on low-end I
 <img src="https://user-images.githubusercontent.com/1029134/186339699-db39b401-4295-4115-b0af-6d45731ea75c.png" width=640 />
 
 Please refer to [here](https://docs.tizen.org/application/dotnet/guides/nui/overview/) for more details. 
+
+
+***
+
 
 ### Look and feel difference of between EFL and NUI (.NET MAUI Controls)
 

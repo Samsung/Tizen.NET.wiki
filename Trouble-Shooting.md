@@ -8,7 +8,15 @@ you need to check the following:
 
 ### Check `PowerShell`security policy
 - `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution. Or, `UnauthorizedAccess` error will be occured.
+
 ```
+about_Execution_Policies(https://go.microsoft.com/fwlink/?LinkID=135170)를 참조하십시오.
+위치 줄:1 문자:1
++ .\workload-install.ps1
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 보안 오류: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+
 $ Set-ExecutionPolicy RemoteSigned
 $ Get-ExecutionPolicy
   RemoteSigned

@@ -54,5 +54,5 @@ The default `RuntimeIdentifier` for Tizen is `tizen-x86`, and you can modify it 
 or
 ```csproj
 <PropertyGroup Condition="$(TargetFramework.Contains('-tizen'))">    
-    <RuntimeIdentifiers>tizen-x86, tizen-armel</RuntimeIdentifiers>
+    <RuntimeIdentifiers>tizen-x86;tizen-armel</RuntimeIdentifiers>
 </PropertyGroup>

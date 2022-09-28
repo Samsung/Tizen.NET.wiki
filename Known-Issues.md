@@ -17,3 +17,9 @@
   - Tizen emulators and devices supporting .NET6 have not yet been officially released. We will announce a binary for testing soon.
 
 - Supporting HotReload is not yet supported for Tizen.
+
+- Setting `RuntimeIdentifiers` is not supported at the moment. Please use `RuntimeIdentifier` instead.
+```csproj
+<PropertyGroup Condition="$(TargetFramework.Contains('-tizen'))">    
+    <RuntimeIdentifiers>tizen-x86;tizen-armel</RuntimeIdentifiers>
+</PropertyGroup>

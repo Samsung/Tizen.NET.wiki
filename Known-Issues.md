@@ -18,7 +18,7 @@
 
 - Supporting HotReload is not yet supported for Tizen.
 
-- Setting `RuntimeIdentifiers` is not supported at the moment. Please use `RuntimeIdentifier` instead.
+- Setting `RuntimeIdentifiers` is supported when build the projects, but not for running apps on Visual Studio `Debug Run` or `Start Without Debugging`.
 ```csproj
 <PropertyGroup Condition="$(TargetFramework.Contains('-tizen'))">    
     <RuntimeIdentifiers>tizen-x86;tizen-armel</RuntimeIdentifiers>

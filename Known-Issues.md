@@ -14,7 +14,8 @@
   - Debug run is expected to be supported from the next general release of Visual studio Tools for Tizen.
 
 - Tizen Emulator supporting .NET6
-  - Tizen emulators and devices supporting .NET6 have not yet been officially released. We will announce a binary for testing soon.
+  - ~Tizen emulators and devices supporting .NET6 have not yet been officially released. We will announce a binary for testing soon.~
+  - Tizen 7.0 emulator that support .NET 6 and .NET MAUI is now available. Please download and install Tizen Studio 5.0 [here](https://developer.tizen.org/development/tizen-studio/download).
 
 - Supporting HotReload is not yet supported for Tizen.
 

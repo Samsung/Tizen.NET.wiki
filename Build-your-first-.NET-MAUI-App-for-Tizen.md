@@ -47,7 +47,7 @@ code .
 
 3. Build and launch the app 
 
-> ℹ️ Tizen emulators and devices that support .NET6 have not yet been officially released, and we will announce a binary for testing soon.
+> ℹ️ You need to use Tizen emulator 7.0 or higher version to run .NET 6 based app.
 
 ```sh
 dotnet build -t:Run -f net6.0-tizen

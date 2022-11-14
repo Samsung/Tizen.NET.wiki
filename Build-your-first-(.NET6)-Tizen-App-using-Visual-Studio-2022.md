@@ -8,7 +8,7 @@
 
 ## Get started with Visual Studio 2022 17.0
 
-> ℹ️ Tizen emulators and devices that support .NET6 have not yet been officially released, and we will announce a binary for testing soon.
+> ℹ️ You need to use Tizen emulator 7.0 or higher version to run .NET 6 based app.
 
 In this tutorial, you'll create your first Tizen .NET app in Visual Studio 2022, and run it on an Tizen emulator:
 

@@ -1,5 +1,4 @@
 # Trouble Shooting
-
 If you encounter problems when installing Tizen workload,
 you need to check the following:
 
@@ -8,7 +7,6 @@ you need to check the following:
 
 ### Check `PowerShell`security policy
 - `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution. Or, `UnauthorizedAccess` error will be occured.
-
 ```
 about_Execution_Policies(https://go.microsoft.com/fwlink/?LinkID=135170)를 참조하십시오.
 위치 줄:1 문자:1
@@ -50,4 +48,12 @@ The default `RuntimeIdentifier` for Tizen is `tizen-x86`, and you can modify it 
 <PropertyGroup Condition="$(TargetFramework.Contains('-tizen'))">    
     <RuntimeIdentifier>tizen-armel</RuntimeIdentifier>
 </PropertyGroup>
+```
+
+### Workload installation fail
+When you try to install a new workload, 
+if the installation fails due to the `tizen workload`,
+you can use `--skip-manifest-update` option.
+```
+~$ dotnet workload install [workload ID] --skip-manifest-update
 ```

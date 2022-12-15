@@ -6,7 +6,7 @@ you need to check the following:
 - This scripts needs to be installed with admin rights.
 
 ### Check `PowerShell`security policy
-- `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution. Or, `UnauthorizedAccess` error will be occured.
+- `RemoteSigned` or higher `ExecutionPolicy` is required for this script execution. Or, `UnauthorizedAccess`, `not digitally signed` error will be occured.
 ```
 about_Execution_Policies(https://go.microsoft.com/fwlink/?LinkID=135170)를 참조하십시오.
 위치 줄:1 문자:1

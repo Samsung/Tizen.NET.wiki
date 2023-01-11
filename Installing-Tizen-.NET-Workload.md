@@ -11,10 +11,7 @@ In this tutorial you will learn how to install [Tizen .NET workload](https://git
     <img src="https://github.com/Samsung/Tizen.NET/blob/5deb121b8d066bb01b620e5a47c24281c6966a83/assets/install-vs-tools-for-tizen.png" width=640/>
 
 #### Install Tizen .NET Workload
-1. Choose **Tools > Options**. Or, type **Options**in the search box and choose **Tools > Options**.
-2. Go to **Tizen > Tools**.
-3. Select **Install Tizen Workload (Preview)**.
-<img src="https://github.com/Samsung/Tizen.NET/blob/5deb121b8d066bb01b620e5a47c24281c6966a83/assets/install-tizen-workload-on-vs.png" width=640/>
+If you start VS after the above extension is installed, it automatically installs in the background.
 
 ## 2. Visual Studio Code
 

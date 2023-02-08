@@ -23,7 +23,7 @@ Please visit to the [link](http://developer.samsung.com/tizendevice/firmware) an
 
 ## Flashing SD card
 
-You can flash SD card using either Tizen tool or a script.
+You can flash SD card using either the Tizen IoT Setup Manager or a script.
 ### Flashing SD card using IoT Setup Manager
 > You can install IoT Setup Manager through Tizen Studio Package manager under Extension SDK.
 >

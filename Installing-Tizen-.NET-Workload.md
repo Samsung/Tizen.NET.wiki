@@ -4,7 +4,7 @@ In this tutorial you will learn how to install [Tizen .NET workload](https://git
 
 #### Prerequisites
 - [Visual Studio 2022](https://visualstudio.microsoft.com/) (17.0 or higher version)
-- [Visual Studio Tools for Tizen](https://docs.tizen.org/application/vstools/install/) (3.6.0.0 or higher version)
+- [Visual Studio Tools for Tizen](https://docs.tizen.org/application/vstools/install/) (3.8.0.0 or higher version)
   1. Start Visual Studio 2022
   2. Choose **Extensions > ManageExtensions**. Or, type **Extensions**in the search box and choose **Manage Extensions**.
   3. Type **Tizen** in the **Search** window and select **Download** of **Visual Studio Tools for Tizen** extension.

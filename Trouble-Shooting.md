@@ -15,8 +15,8 @@ about_Execution_Policies(https://go.microsoft.com/fwlink/?LinkID=135170)를 참�
     + CategoryInfo          : 보안 오류: (:) [], PSSecurityException
     + FullyQualifiedErrorId : UnauthorizedAccess
 
-$ Set-ExecutionPolicy RemoteSigned
-$ Get-ExecutionPolicy
+PS > Set-ExecutionPolicy RemoteSigned
+PS > Get-ExecutionPolicy
   RemoteSigned
 ```
 
@@ -29,13 +29,20 @@ $ Get-ExecutionPolicy
 ### Uninstall Tizen workload
 - using dotnet command with workload ID
 ```
-$ dotnet workload list
-Installed Workload Ids      Installation Source
-----------------------------
-tizen            SDK 6.0.300
-$ dotnet workload uninstall tizen
+PS > dotnet --version
+  7.0.302
+PS > dotnet workload list
+  설치된 워크로드 ID           매니페스트 버전               설치 원본
+  --------------------------------------------------------------
+  tizen                 7.0.114/7.0.300        SDK 7.0.300
+PS > dotnet workload uninstall tizen
+  tizen에 대한 워크로드 설치 레코드를 제거하는 중...
+  워크로드를 제거함: tizen
 ```
-- Remove workload manifest directory `C:\Program Files\dotnet\sdk-manifests\6.0.300\samsung.net.sdk.tizen`
+- Remove workload manifest directory `C:\Program Files\dotnet\sdk-manifests\7.0.300\samsung.net.sdk.tizen`
+- Depending on the installed dotnet sdk version, the installed manifest directory path may be dirrerent.
+  - `C:\Program Files\dotnet\sdk-manifests\6.0.400\samsung.net.sdk.tizen`
+  - `C:\Program Files\dotnet\sdk-manifests\7.0.300\samsung.net.sdk.tizen`
 
 ### BadImageFormatException
 In case you face a BadImageFormatException like below. You need to set a proper `RuntimeIdentifier` on your csproj.
@@ -55,5 +62,5 @@ When you try to install a new workload,
 if the installation fails due to the `tizen workload`,
 you can use `--skip-manifest-update` option.
 ```
-~$ dotnet workload install [workload ID] --skip-manifest-update
+PS > dotnet workload install [workload ID] --skip-manifest-update
 ```

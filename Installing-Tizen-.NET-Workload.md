@@ -1,4 +1,5 @@
-In this tutorial you will learn how to install [Tizen .NET workload](https://github.com/Samsung/Tizen.NET/tree/main/workload), which is essential for building Tizen .NET app with Visual Studio, Visual Studio Tooks for Tizen, and CLI.
+In this tutorial you will learn how to install [Tizen .NET workload](https://github.com/Samsung/Tizen.NET/tree/main/workload), which is essential for building Tizen .NET app.
+Tizen Workload can be installed via Visual Studio Tools for Tizen, or CLI.
 
 ## 1. Visual Studio
 

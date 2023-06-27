@@ -33,7 +33,6 @@ If you start VS after the above extension is installed, it automatically install
 
 #### Prerequisites
 - [.NET6 SDK](https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/install/) (6.0.0 or higher version)
-- [Visual Studio Tools for Tizen](https://docs.tizen.org/application/vstools/install/) (1.5.0 or higher version)
 
 #### Install Tizen .NET Workload
 You can install Tizen workload for .NET 6.0 by using the installer script.
@@ -47,7 +46,7 @@ You can install Tizen workload for .NET 6.0 by using the installer script.
   ```
   * On Windows:
   ```powershell
-  Invoke-WebRequest 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' -Proxy $env:HTTP_PROXY -ProxyUseDefaultCredentials -OutFile 'workload-install.ps1';
+  Invoke-WebRequest 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' -OutFile 'workload-install.ps1';
   ./workload-install.ps1 [-v <version>] [-d <directory>]
   ```
   

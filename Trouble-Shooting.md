@@ -64,3 +64,14 @@ you can use `--skip-manifest-update` option.
 ```
 PS > dotnet workload install [workload ID] --skip-manifest-update
 ```
+
+### Invoke-WebRequest fail
+When you try to excute `Invoke-WebRequest` on PowerShell,
+```
+Invoke-WebRequest : 요청이 중단되었습니다. SSL/TLS 보안 채널을 만들 수 없습니다.
+or
+The request was aborted: Could not create SSL/TLS secure channel.
+
+PS> [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+PS> Invoke-WebRequest 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' -OutFile 'workload-install.ps1';
+```

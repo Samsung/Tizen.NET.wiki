@@ -80,9 +80,9 @@ PS> Invoke-WebRequest 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/
 If multiple dotnet SDKs are installed, a conflict may occur in installing the workload.
 ```
 PS> dotnet --list-sdks
-6.0.404 [C:\Program Files\dotnet\sdk]
-7.0.100 [C:\Program Files\dotnet\sdk]
-8.0.100 [C:\Program Files\dotnet\sdk]
+6.0.xxx [C:\Program Files\dotnet\sdk]
+7.0.xxx [C:\Program Files\dotnet\sdk]
+8.0.xxx [C:\Program Files\dotnet\sdk]
 ```
 
 The following options are available for installing the workload.

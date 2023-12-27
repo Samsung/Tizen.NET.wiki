@@ -75,3 +75,19 @@ The request was aborted: Could not create SSL/TLS secure channel.
 PS> [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 PS> Invoke-WebRequest 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' -OutFile 'workload-install.ps1';
 ```
+
+### Multiple dotnet sdks
+If multiple dotnet SDKs are installed, a conflict may occur in installing the workload.
+```
+PS> dotnet --list-sdks
+6.0.404 [C:\Program Files\dotnet\sdk]
+7.0.100 [C:\Program Files\dotnet\sdk]
+8.0.100 [C:\Program Files\dotnet\sdk]
+```
+
+The following options are available for installing the workload.
+```
+PS> ./workload-install.ps1 -u // Install the workload on all SDKs.
+or
+PS> ./workload-install.ps1 -t [dotnet-sdk-version] // Receive an dotnet sdk version and install the appropriate workload.
+```

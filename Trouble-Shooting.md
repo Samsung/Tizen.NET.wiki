@@ -91,3 +91,21 @@ PS> ./workload-install.ps1 -u // Install the workload on all SDKs.
 or
 PS> ./workload-install.ps1 -t [dotnet-sdk-version] // Receive an dotnet sdk version and install the appropriate workload.
 ```
+
+### Linux proxy
+Failure to unzip during installation
+```
+[10:20:34] Downloading workload install script...
+[10:20:34] workload install script download completed
+[11:21:00] Installing Dotnet workload started...
+[11:25:22] Installing done!
+[11:25:22] [sudo] password for test: Check Tizen Workload for sdk 8.0.202.
+Return cached latest version: 8.0.145
+Installing samsung.net.sdk.tizen.manifest-8.0.200/8.0.145 to /home/test/.dotnet/sdk-manifests/8.0.200...
+unzip:  cannot find or open /tmp/tmp.mueladk6T0/manifest.zip, /tmp/tmp.mueladk6T0/manifest.zip.zip or /tmp/tmp.mueladk6T0/manifest.zip.ZIP.
+No such files to install.
+DONE
+```
+The following options need to be added to the curl command.
+e,g,) --proxy http://10.112.1.184:8080
+

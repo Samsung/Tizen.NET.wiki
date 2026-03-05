@@ -106,6 +106,7 @@ unzip:  cannot find or open /tmp/tmp.mueladk6T0/manifest.zip, /tmp/tmp.mueladk6T
 No such files to install.
 DONE
 ```
-The following options need to be added to the curl command.
+You need to check if `curl` is installed and working properly on your PC.
+Additional, try using the proxy option along with the following command:
 e,g,) --proxy http://10.112.1.184:8080
 

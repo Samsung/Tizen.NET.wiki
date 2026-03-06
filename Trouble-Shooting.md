@@ -92,7 +92,7 @@ or
 PS> ./workload-install.ps1 -t [dotnet-sdk-version] // Receive an dotnet sdk version and install the appropriate workload.
 ```
 
-### Linux proxy
+### Using `Curl`
 Failure to unzip during installation
 ```
 [10:20:34] Downloading workload install script...
